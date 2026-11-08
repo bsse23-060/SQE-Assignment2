@@ -1,0 +1,1 @@
+timestamp,run_id,trial_id,test_case,representative_id,expected_result,actual_result,outcome,duration_seconds,screenshot_path,log_path,representative_fingerprint

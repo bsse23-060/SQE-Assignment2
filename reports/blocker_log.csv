@@ -1,0 +1,82 @@
+timestamp,run_id,trial_id,test_case,representative_id,expected_result,actual_result,outcome,duration_seconds,screenshot_path,log_path,representative_fingerprint
+2026-11-08T10:37:51.199920+00:00,20261108T103751Z-3731331d,TC05-I-R001,TC05-I,TC05-I-REP-001,Catalog browsing resumes and cart remains empty,"BLOCKED: ElementClickInterceptedException: Message: element click intercepted: Element <a href=""/"" class=""button accent2"">...</a> is not clickable at point (624, 463). Other element would receive the click: <shopify-forms-embed id=""app-embed-container-1092204"" style=""display: block;""></shopify-forms-embed>
+  (Session info: chrome=156.0.8078.80); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff79f38be65]
+	(No symbol) [0x7ff79f2935f0]
+	(No symbol) [0x7ff79f1026d3]
+	(No symbol) [0x7ff79f9137d2]
+	(No symbol) [0x7ff79f911df3]
+	(No symbol) [0x7ff79f90fd47]
+	(No symbol) [0x7ff79f90f4ce]
+	(No symbol) [0x7ff79f9040fa]
+	(No symbol) [0x7ff79f9207da]
+	(No symbol) [0x7ff79f903b39]
+	(No symbol) [0x7ff79f903ad0]
+	(No symbol) [0x7ff79f136661]
+	(No symbol) [0x7ff79f11b969]
+	(No symbol) [0x7ff79f11cca3]
+	(No symbol) [0x7ff79f805af1]
+	(No symbol) [0x7ff79f8267f7]
+	(No symbol) [0x7ff79f81ce20]
+	(No symbol) [0x7ff79f4aff8e]
+	(No symbol) [0x7ff79f2a2865]
+	(No symbol) [0x7ff79f29d1d4]
+	(No symbol) [0x7ff79f29d364]
+	(No symbol) [0x7ff79f28644c]
+	(No symbol) [0x7ffbe717dda7]
+	(No symbol) [0x7ffbe83fee4c]
+",BLOCKED,18.441,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T103751Z-3731331d\TC05-I-R001\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T103751Z-3731331d\TC05-I-R001\execution.log,0498f5a4ae0f7adff2b711e293b1d872c7fbdcb30c07e9dbd46e46b99e77ca66
+2026-11-08T10:38:48.540455+00:00,20261108T103848Z-35e5b1a5,TC05-I-R002,TC05-I,TC05-I-REP-002,Catalog browsing resumes and cart remains empty,"BLOCKED: ElementClickInterceptedException: Message: element click intercepted: Element <a href=""/"" class=""button accent2"">...</a> is not clickable at point (628, 463). Other element would receive the click: <shopify-forms-embed id=""app-embed-container-1092204"" style=""display: block;""></shopify-forms-embed>
+  (Session info: chrome=156.0.8078.80); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff79f38be65]
+	(No symbol) [0x7ff79f2935f0]
+	(No symbol) [0x7ff79f1026d3]
+	(No symbol) [0x7ff79f9137d2]
+	(No symbol) [0x7ff79f911df3]
+	(No symbol) [0x7ff79f90fd47]
+	(No symbol) [0x7ff79f90f4ce]
+	(No symbol) [0x7ff79f9040fa]
+	(No symbol) [0x7ff79f9207da]
+	(No symbol) [0x7ff79f903b39]
+	(No symbol) [0x7ff79f903ad0]
+	(No symbol) [0x7ff79f136661]
+	(No symbol) [0x7ff79f11b969]
+	(No symbol) [0x7ff79f11cca3]
+	(No symbol) [0x7ff79f805af1]
+	(No symbol) [0x7ff79f8267f7]
+	(No symbol) [0x7ff79f81ce20]
+	(No symbol) [0x7ff79f4aff8e]
+	(No symbol) [0x7ff79f2a2865]
+	(No symbol) [0x7ff79f29d1d4]
+	(No symbol) [0x7ff79f29d364]
+	(No symbol) [0x7ff79f28644c]
+	(No symbol) [0x7ffbe717dda7]
+	(No symbol) [0x7ffbe83fee4c]
+",BLOCKED,18.301,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T103848Z-35e5b1a5\TC05-I-R002\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T103848Z-35e5b1a5\TC05-I-R002\execution.log,1f966afb4aa93d72f4385ad7043c6623ab62b24a245a5493aebfd14e7803a66a
+2026-11-08T11:34:07.152899+00:00,20261108T113407Z-e6dff6bb,TC01-V-R001,TC01-V,TC01-V-REP-001,Account created and activated; explicit authenticated identity,BLOCKED: Reserved example email is a plan placeholder; replace with a distinct authorized test-controlled identity before submission,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113407Z-e6dff6bb\TC01-V-R001\execution.log,bed123df8f53b2435ee53de5520a276a3fb798041dc53b8142a7083a460ef2cc
+2026-11-08T11:34:19.306605+00:00,20261108T113419Z-d2c777e1,TC01-I-R001,TC01-I,TC01-I-REP-001,Email-specific rejection; no account/authenticated transition,BLOCKED: An approved disposable account fixture is required,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113419Z-d2c777e1\TC01-I-R001\execution.log,8bb5a81cbe9696332dd4f10131364eac5e1bb481601777bad29625d1dddbc624
+2026-11-08T11:34:30.675881+00:00,20261108T113430Z-22aad6b7,TC02-V-R001,TC02-V,TC02-V-REP-001,Correct cart reaches authenticated prepayment; no order,BLOCKED: An approved disposable account fixture is required,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113430Z-22aad6b7\TC02-V-R001\execution.log,5167c09b40035916313fca1f0719c6bc394f791499f15ae14faa23ab7ffa4d50
+2026-11-08T11:34:42.579035+00:00,20261108T113442Z-14c25196,TC02-I-R001,TC02-I,TC02-I-REP-001,Supported registered-only path demands authentication; no false identity,BLOCKED: Locator 'cart_rows' is unverified; inspect this UI and record evidence before execution,BLOCKED,3.275,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113442Z-14c25196\TC02-I-R001\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113442Z-14c25196\TC02-I-R001\execution.log,be4361c6e1d4a0a100d5fa1f8012537da46053d5fc92602bb4c3900666c3eeae
+2026-11-08T11:34:59.977976+00:00,20261108T113459Z-9010e3f4,TC03-V-R001,TC03-V,TC03-V-REP-001,Correct guest cart reaches prepayment; no order,BLOCKED: Reserved example email is a plan placeholder; replace with a distinct authorized test-controlled identity before submission,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113459Z-9010e3f4\TC03-V-R001\execution.log,e6fd9ce9574320c445fb671d4f1462fcb58f2379b486c8eaeb58a0187359fca0
+2026-11-08T11:35:11.966257+00:00,20261108T113511Z-c8012780,TC03-I-R001,TC03-I,TC03-I-REP-001,Email-specific rejection prevents prepayment advancement,BLOCKED: An approved synthetic contact/address fixture is required,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113511Z-c8012780\TC03-I-R001\execution.log,30a70c00e9e5ef1f034df9eb54665c687fcb5c8f6cee814e98de18a189fe2f05
+2026-11-08T11:35:21.043445+00:00,20261108T113521Z-797f0260,TC04-V-R001,TC04-V,TC04-V-REP-001,All names variants quantities prices and subtotal reconcile,BLOCKED: Locator 'cart_rows' is unverified; inspect this UI and record evidence before execution,BLOCKED,3.27,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113521Z-797f0260\TC04-V-R001\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113521Z-797f0260\TC04-V-R001\execution.log,cad384e849cf9605fa45521b91e0758808bae9c2c5cd0cac53a9db7591707cbd
+2026-11-08T11:36:01.480348+00:00,20261108T113601Z-fc494d26,TC05-V-R001,TC05-V,TC05-V-REP-001,Catalog browsing resumes and full cart snapshot preserved,BLOCKED: Locator 'cart_rows' is unverified; inspect this UI and record evidence before execution,BLOCKED,3.182,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113601Z-fc494d26\TC05-V-R001\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T113601Z-fc494d26\TC05-V-R001\execution.log,cffb02d2e3f8c6ff2b3af09448a26f2e6427a820e7e1fbb9e4a5943abb2bd67f
+2026-11-08T11:57:36.904774+00:00,20261108T115736Z-8cc6c9e6,TC01-V-SUITE-VERIFY-001,TC01-V,TC01-V-SUITE-VERIFY-REP-001,Account created and activated; explicit authenticated identity,BLOCKED: User confirmed no authorized disposable identity is available; genuine registration cannot be executed.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115736Z-8cc6c9e6\TC01-V-SUITE-VERIFY-001\execution.log,a34aab223d9cf539e0f281d9783c9fc3ca09b34a703d1a6ab009f191a0fee553
+2026-11-08T11:57:46.454530+00:00,20261108T115746Z-ce498c0c,TC01-I-SUITE-VERIFY-001,TC01-I,TC01-I-SUITE-VERIFY-REP-001,Email-specific rejection; no account/authenticated transition,BLOCKED: User confirmed no approved registration-context fixture is available; all other required fields must be valid for this negative test.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115746Z-ce498c0c\TC01-I-SUITE-VERIFY-001\execution.log,2d41ac7a94af814c6453370263f237954f57b59464621a2f0d3397b4b9b54e12
+2026-11-08T11:57:54.057781+00:00,20261108T115754Z-bf60d7a7,TC02-V-SUITE-VERIFY-001,TC02-V,TC02-V-SUITE-VERIFY-REP-001,Correct cart reaches authenticated prepayment; no order,BLOCKED: User confirmed no authorized test account or approved synthetic contact/address fixture is available.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115754Z-bf60d7a7\TC02-V-SUITE-VERIFY-001\execution.log,8aa663d51bed97e7945f97ca074043aad17c47f9c22b1dc17ef7523565872d34
+2026-11-08T11:58:06.472618+00:00,20261108T115806Z-1847e229,TC02-I-SUITE-VERIFY-001,TC02-I,TC02-I-SUITE-VERIFY-REP-001,Supported registered-only path demands authentication; no false identity,BLOCKED: No distinct registered-only checkout restriction or authenticated-identity oracle has been verified; a generic sign-in page is insufficient.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115806Z-1847e229\TC02-I-SUITE-VERIFY-001\execution.log,3bf94b439b7c4f001f375e4d5d477ba825360cf96ae161d9d4d98f5b7da6487a
+2026-11-08T11:58:15.063625+00:00,20261108T115815Z-31836d7e,TC03-V-SUITE-VERIFY-001,TC03-V,TC03-V-SUITE-VERIFY-REP-001,Correct guest cart reaches prepayment; no order,BLOCKED: User confirmed no approved synthetic guest email/contact/address fixture is available.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115815Z-31836d7e\TC03-V-SUITE-VERIFY-001\execution.log,d46b9e3453d16dda31d1bc79c2138d446659695f114dda188363075e05d4ddc3
+2026-11-08T11:58:26.379004+00:00,20261108T115826Z-3c8d5fd9,TC03-I-SUITE-VERIFY-001,TC03-I,TC03-I-SUITE-VERIFY-REP-001,Email-specific rejection prevents prepayment advancement,BLOCKED: User confirmed no approved synthetic guest contact/address fixture is available for the other required valid fields.,BLOCKED,0.006,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115826Z-3c8d5fd9\TC03-I-SUITE-VERIFY-001\execution.log,e8b78a68b24a2fd79fa59ba224d4da22c537b7f9ba20defd1dc194c80723cb1f
+2026-11-08T11:58:40.648559+00:00,20261108T115840Z-f82054b8,TC04-V-SUITE-VERIFY-001,TC04-V,TC04-V-SUITE-VERIFY-REP-001,All names variants quantities prices and subtotal reconcile,"BLOCKED: TimeoutException: Message: 
+",BLOCKED,40.073,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115840Z-f82054b8\TC04-V-SUITE-VERIFY-001\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T115840Z-f82054b8\TC04-V-SUITE-VERIFY-001\execution.log,1d226fc82d1cc4f4de49b51a2d5f6349064f5123a0981e53584419a1d353bef1
+2026-11-08T12:10:43.856821+00:00,20261108T121043Z-20b3b644,TC01-V-R002,TC01-V,TC01-V-REP-002,Account created and activated; explicit authenticated identity,BLOCKED: User confirmed no authorized disposable identity is available; genuine registration cannot be executed.,BLOCKED,0.005,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121043Z-20b3b644\TC01-V-R002\execution.log,711c1f14d1f28e824802518cc7f7271cebf081c3b02d1cbe6decd58da1868a40
+2026-11-08T12:10:51.333895+00:00,20261108T121051Z-c0365796,TC01-I-R002,TC01-I,TC01-I-REP-002,Email-specific rejection; no account/authenticated transition,BLOCKED: User confirmed no approved registration-context fixture is available; all other required fields must be valid for this negative test.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121051Z-c0365796\TC01-I-R002\execution.log,86465e1c31b081e16e2acf2733c0867996e7141d8d88e679d814581f53e1d8d8
+2026-11-08T12:10:58.898923+00:00,20261108T121058Z-131743e8,TC02-V-R002,TC02-V,TC02-V-REP-002,Correct cart reaches authenticated prepayment; no order,BLOCKED: User confirmed no authorized test account or approved synthetic contact/address fixture is available.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121058Z-131743e8\TC02-V-R002\execution.log,1c42d5a104fa2cb47fc43884aa14ac535bdaefb2b17fb154685604488772d253
+2026-11-08T12:11:11.986271+00:00,20261108T121111Z-b5ae722d,TC02-I-R002,TC02-I,TC02-I-REP-002,Supported registered-only path demands authentication; no false identity,BLOCKED: No distinct registered-only checkout restriction or authenticated-identity oracle has been verified; a generic sign-in page is insufficient.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121111Z-b5ae722d\TC02-I-R002\execution.log,20f8438caa93a6232cce920ddbad00c0d621d7c5ec6b373c3f41abef7d940ecc
+2026-11-08T12:11:24.798377+00:00,20261108T121124Z-b241d62b,TC03-V-R002,TC03-V,TC03-V-REP-002,Correct guest cart reaches prepayment; no order,BLOCKED: User confirmed no approved synthetic guest email/contact/address fixture is available.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121124Z-b241d62b\TC03-V-R002\execution.log,822aee15ec446fdc891a075cde64ec703eb67c236c05e4a7c36a676d980d02af
+2026-11-08T12:11:36.219579+00:00,20261108T121136Z-298af6eb,TC03-I-R002,TC03-I,TC03-I-REP-002,Email-specific rejection prevents prepayment advancement,BLOCKED: User confirmed no approved synthetic guest contact/address fixture is available for the other required valid fields.,BLOCKED,0.004,,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121136Z-298af6eb\TC03-I-R002\execution.log,41d101675eb88041512c17b76cceb29c85fd0c2d8946ac2670953aba0ccda9d3
+2026-11-08T12:11:50.378868+00:00,20261108T121150Z-1b6514f6,TC04-V-R002,TC04-V,TC04-V-REP-002,All names variants quantities prices and subtotal reconcile,BLOCKED: Add-to-cart drawer did not confirm 'Prime Intense 100ML - EBMF-PrimeIntense' at quantity 1 after popup handling,BLOCKED,60.152,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121150Z-1b6514f6\TC04-V-R002\blocked.png,C:\Users\saram\Desktop\Github projects\SQE A2\artifacts\evidence\20261108T121150Z-1b6514f6\TC04-V-R002\execution.log,1f698f942bdcab3fc4f6c7e67880cc5edbd86a78dd15cf8b11e9ffb97e601427

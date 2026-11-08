@@ -1,0 +1,113 @@
+{
+  "requested_url": "https://edenrobe.com/pages/privacy",
+  "timestamp": "2026-11-08T09:45:05.116895+00:00",
+  "kind": "READ_ONLY_DISCOVERY_NOT_TRIAL",
+  "controls": [],
+  "forms": [
+    {
+      "attributes": {
+        "accept-charset": "UTF-8",
+        "action": "/contact#contact_form",
+        "class": "signup-form",
+        "id": "contact_form",
+        "method": "post"
+      },
+      "text": "Email\nI agree to receiving marketing emails and special deals"
+    },
+    {
+      "attributes": {
+        "action": "/search",
+        "class": "searchform",
+        "method": "get",
+        "role": "search"
+      },
+      "text": ""
+    }
+  ],
+  "headings": [
+    {
+      "attributes": {
+        "style": "margin: 0;"
+      },
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "attributes": {},
+      "tag": "H1",
+      "text": "Privacy Policy"
+    },
+    {
+      "attributes": {
+        "class": "h3"
+      },
+      "tag": "H2",
+      "text": "Newsletter"
+    }
+  ],
+  "inputs": [
+    {
+      "attributes": {
+        "name": "form_type",
+        "type": "hidden",
+        "value": "customer"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "utf8",
+        "type": "hidden",
+        "value": "✓"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "contact[tags]",
+        "type": "hidden",
+        "value": "newsletter"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "autocapitalize": "off",
+        "autocomplete": "email",
+        "autocorrect": "off",
+        "id": "NewsletterForm--sections--25532902080785__email_signup_34aPaY",
+        "name": "contact[email]",
+        "pattern": "^([a-zA-Z0-9_\\-\\.]+)@((\\[[0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3}\\.)|(([a-zA-Z0-9\\-]+\\.)+))([a-zA-Z]{2,4}|[0-9]{1,10})(\\]?)$",
+        "placeholder": "Email",
+        "required": "",
+        "title": "xxx@xxx.xxx",
+        "type": "email",
+        "value": ""
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "id": "NewsletterTerms-",
+        "required": "",
+        "type": "checkbox"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "autocomplete": "off",
+        "class": "search-field",
+        "id": "side-panel-search-input",
+        "name": "q",
+        "placeholder": "Search for anything",
+        "type": "search",
+        "value": ""
+      },
+      "tag": "INPUT"
+    }
+  ],
+  "text": "Skip to content\nSpecial Price Drop\n🔥 CLUB RIVIERA - Blazers Collection '26\n🔥 All Aboard - Boys Winter Collection '26\n🔥 Modern Heiress - Premium Silk Collection '26\n📺 Join Our Whatsapp Channel\nSpecial Price Drop\n🔥 CLUB RIVIERA - Blazers Collection '26\n🔥 All Aboard - Boys Winter Collection '26\n🔥 Modern Heiress - Premium Silk Collection '26\n📺 Join Our Whatsapp Channel\nSpecial Price Drop\n🔥 CLUB RIVIERA - Blazers Collection '26\n🔥 All Aboard - Boys Winter Collection '26\n🔥 Modern Heiress - Premium Silk Collection '26\n📺 Join Our Whatsapp Channel\nSpecial Price Drop\nNew Collections\nCeremonial\nWomen Pret\nWomen\nMen\nBoys\nGirls\nFragrances\nWinter Collection\nAccessories\nPK\n0\nPrivacy Policy\n\nWe take every possible step to ensure the privacy of all our customers is protected. We keep a thorough check as part of our privacy policy agreement to ensure the data is secured and is not used for any purpose other than the intended so as to keep our valued customers informed of all the latest promotions and offers.\n\nPersonal identification information\n\nWe collect user’s personal identification information in ways; however, not limited to our webpage registration form (comprising of fields including: name, email address, phone number and shipping address). We collect information when any user submit their information voluntarily and they can also refuse to give any information while engaging different activities or buying on our online shopping portal.\n\nNon-personal identification information\n\nWe collect non-personal identification information of customers when they visit us in stores and particularly online. The information is mostly related to their computers, browsers, internet providers, or operating systems etc. responsible for providing users connectivity to our website.\n\nWeb browser cookies\n\nWe do not collect any “cookies” to enhance user experience until or unless they like to voluntarily submit or accept the cookies which they can refuse anytime by changing their browser settings.\n\nSharing your personal information\n\nWe don’t sell, rent or trade user’s personal identification information and strictly condemn the sharing of such information with any affiliates, advertisers and vendors. We might share general information like demographics, gender which is not linked to any personal identification of any user.\n\nContacting us\n\nIf you have any queries or concerns regarding this Privacy Policy, please contact us at cs@edenrobe.com \n\nCookies :\n\nWhen you visit a website the “cookies” tend to store small amounts of data. The cookies cannot personally identify you; however, they can tell us about your computer settings and your internet connection e.g. your computer’s operating system and platform, IP address, your browsing timing, your area location and your browsing patterns.\n\nHence once we have figured out which features you are interested in, we can modify our content according to your need. You do have the ability to accept or decline cookies by modifying your browser settings. Our website is viewable even if you disable the cookie function on your browser. However, if you disable cookies, some advanced and customized features will not be available to you.\n\nMost internet browsers accept cookies automatically but you can always alter these settings to remove cookies and prevent the automatic acceptance as per your preference.\n\nSecurity :\n\nAs per our policy, all of your personal information – such as your name, postal or email addresses, telephone number and all other detail remain absolutely safe with our customer support team. The personal information that you provide us is stored in a secured location which is accessible only by the concerned staff, and is just used for the purposes set forth in this policy, such as to respond to any of your queries or to fulfil your order deliveries.\n\nNewsletter\n\nSign up for our newsletter and receive exclusive offers!\n\nEmail\nI agree to receiving marketing emails and special deals\n\nEmail us: cs@edenrobe.com\nCustomer Support: 021 37133266\n\nFollow Us\nFacebook\nInstagram\nWhatsapp\nLinkedin\nWhatsapp Channel\nTop Categories\nAllure Khaddar\nWomen Unstitched\nWomen Pret\nFragrances\nGift Cards\nInformation\nAbout Us\nBlogs\nStore Locator\nPrivacy Policy\nTerm & Condition\nFAQs\nCustomer Care\nReturn & Exchange Policy\nExchange Form\nShipping Policy\nContact Us\nCustomer Support: 021 37133266\nTrack Your Order\n\n© 2026 edenrobe PK, ALL RIGHTS RESERVED.\n\nPrivacy Policy\n|\nTerms & Conditions\n|\nFAQs\nCART\n\nYour cart is currently empty.\n\nSTART SHOPPING\nSELECT OPTIONS\nPOPULAR SEARCHES\nSPECIAL PRICE DROPNEW COLLECTIONSCEREMONIALWOMEN PRETWOMENMENBOYSGIRLSFRAGRANCESWINTER COLLECTIONACCESSORIESACCESSORIES\nTRENDING NOW\n100ml\nPrime Intense 100ML\n\nMen's Perfume\n\nPKR 3,000\n100ml\nRakeed 100ML\n\nUnisex Perfume\n\nPKR 3,000\n100ml\nPrime 100ML\n\nMen's Perfume\n\nPKR 4,000\n100ml\nTimeus 100ML\n\nMen's Perfume\n\nPKR 2,500\n150ml\nPrime 150ML\n\nMen's Deodorant\n\nPKR 800\n100ml\nInnocens 100ML\n\nWomen's Perfume\n\nPKR 4,000\n120ml\nAlpha 120ML\n\nMen's Perfume\n\nPKR 3,000",
+  "title": "Privacy Policy - edenrobe PK",
+  "url": "https://edenrobe.com/pages/privacy"
+}

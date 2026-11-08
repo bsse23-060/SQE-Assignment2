@@ -1,0 +1,71 @@
+{
+  "requested_url": "https://edenrobe.com/account/register",
+  "timestamp": "2026-11-08T09:44:58.538813+00:00",
+  "kind": "READ_ONLY_DISCOVERY_NOT_TRIAL",
+  "controls": [
+    {
+      "attributes": {
+        "aria-busy": "false",
+        "aria-label": "Continue",
+        "aria-live": "polite",
+        "class": "_1m2hr9gj _1m2hr9gi _1fragem12w _1fragemws _1fragemyd _1fragem126 _1fragem12n _1fragem12p _1fragem12e _1fragemyk _1m2hr9g1n _1m2hr9g1e _1m2hr9g19 _1fragem12d _1m2hr9g1v _1m2hr9g1u _1m2hr9g16 _1m2hr9gm _1m2hr9gk _1fragem5u _1m2hr9g1s _16s97g78w _1m2hr9g1i",
+        "type": "submit"
+      },
+      "tag": "BUTTON",
+      "text": ""
+    }
+  ],
+  "forms": [
+    {
+      "attributes": {
+        "action": "",
+        "class": "km09ry0 _1fragem5z",
+        "id": "FormP0-17",
+        "method": "POST",
+        "novalidate": ""
+      },
+      "text": "Email\nEmail me with news and offers\nSubmit"
+    }
+  ],
+  "headings": [
+    {
+      "attributes": {
+        "class": "n8k95w1 n8k95w0 _1fragemws n8k95w2 n8k95wg"
+      },
+      "tag": "H1",
+      "text": "Sign in"
+    }
+  ],
+  "inputs": [
+    {
+      "attributes": {
+        "aria-labelledby": "customer-authentication-web-email-label",
+        "aria-required": "true",
+        "autocomplete": "email",
+        "class": "_7ozb2uq _7ozb2up _1fragemws _1fragemzf _1fragem11y _1fragem12u _1fragem12b _7ozb2uv _7ozb2uu _1fragem12j _1fragem12e _1fragem12t _7ozb2u11 _7ozb2u3 _7ozb2u17 _7ozb2u1p _7ozb2ur",
+        "data-1p-ignore": "true",
+        "data-bwignore": "true",
+        "data-form-type": "other",
+        "data-lpignore": "true",
+        "dir": "ltr",
+        "id": "customer-authentication-web-email",
+        "placeholder": "Email",
+        "required": "",
+        "type": "email"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "class": "_1mmswk98 _1mmswk97 _1fragemzq _1fragemzo _1fragemzs _1fragemzm _1fragemk5 _1fragemjl _1fragemkp _1fragemj1 _1fragemm8 _1fragemlo _1fragemms _1frageml4 _1fragemyk _1fragem133 _1fragem5u _1fragemzf _1fragem4q _1fragem12j _1fragem12d _1fragem12q _1mmswk9d _1mmswk9b _1fragemyd",
+        "id": "marketing-consent",
+        "name": "marketing-consent",
+        "type": "checkbox"
+      },
+      "tag": "INPUT"
+    }
+  ],
+  "text": "Sign in\n\nSign in or create an account\n\nor\nEmail\nEmail me with news and offers\nSubmit\n\nBy continuing, you agree to our \nTerms of service\n\nPrivacy policy\nexternalNewWindow\nnewWindow\nexternal",
+  "title": "Sign in - edenrobe PK",
+  "url": "https://shopify.com/authentication/84137967889/login"
+}

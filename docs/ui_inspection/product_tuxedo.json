@@ -1,0 +1,273 @@
+{
+  "requested_url": "https://edenrobe.com/products/tuxedo-100ml-ebmf-tuxedo100ml",
+  "timestamp": "2026-11-08T09:49:08.788619+00:00",
+  "kind": "READ_ONLY_DISCOVERY_NOT_TRIAL",
+  "controls": [
+    {
+      "attributes": {
+        "class": "single-add-to-cart-button button outline ",
+        "id": "AddToCart",
+        "name": "add",
+        "type": "submit"
+      },
+      "tag": "BUTTON",
+      "text": "ADD TO CART"
+    }
+  ],
+  "forms": [
+    {
+      "attributes": {
+        "accept-charset": "UTF-8",
+        "action": "/cart/add",
+        "class": "form",
+        "data-type": "add-to-cart-form",
+        "enctype": "multipart/form-data",
+        "id": "product-form-template--25532901622033__main-product",
+        "method": "post",
+        "novalidate": "novalidate"
+      },
+      "text": "ADD TO CART"
+    },
+    {
+      "attributes": {
+        "accept-charset": "UTF-8",
+        "action": "/cart/add",
+        "class": "installment",
+        "enctype": "multipart/form-data",
+        "id": "product-form-installment",
+        "method": "post"
+      },
+      "text": ""
+    },
+    {
+      "attributes": {
+        "accept-charset": "UTF-8",
+        "action": "/contact#contact_form",
+        "class": "signup-form",
+        "id": "contact_form",
+        "method": "post"
+      },
+      "text": "Email\nI agree to receiving marketing emails and special deals"
+    },
+    {
+      "attributes": {
+        "action": "/search",
+        "class": "searchform",
+        "method": "get",
+        "role": "search"
+      },
+      "text": ""
+    }
+  ],
+  "headings": [
+    {
+      "attributes": {
+        "style": "margin: 0;"
+      },
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "attributes": {
+        "class": "product-title uppercase--true"
+      },
+      "tag": "H1",
+      "text": "Tuxedo 100ML"
+    },
+    {
+      "attributes": {
+        "class": "h3"
+      },
+      "tag": "H2",
+      "text": "YOU MAY ALSO LIKE"
+    },
+    {
+      "attributes": {
+        "class": "h3"
+      },
+      "tag": "H2",
+      "text": "Recently viewed products"
+    },
+    {
+      "attributes": {
+        "class": "h3"
+      },
+      "tag": "H2",
+      "text": "Newsletter"
+    }
+  ],
+  "inputs": [
+    {
+      "attributes": {
+        "checked": "",
+        "form": "product-form-template--25532901622033__main-product",
+        "id": "template--25532901622033__main-product-1-0",
+        "name": "Size",
+        "type": "radio",
+        "value": "100ml"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "form_type",
+        "type": "hidden",
+        "value": "product"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "utf8",
+        "type": "hidden",
+        "value": "✓"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "id",
+        "type": "hidden",
+        "value": "54100720714001"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "product-id",
+        "type": "hidden",
+        "value": "11164033548561"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "section-id",
+        "type": "hidden",
+        "value": "template--25532901622033__main-product"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "form_type",
+        "type": "hidden",
+        "value": "product"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "utf8",
+        "type": "hidden",
+        "value": "✓"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "id",
+        "type": "hidden",
+        "value": "54100720714001"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "product-id",
+        "type": "hidden",
+        "value": "11164033548561"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "section-id",
+        "type": "hidden",
+        "value": "template--25532901622033__main-product"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "class": "product-checkbox",
+        "data-product-id": "11151828418833",
+        "id": "product-11151828418833",
+        "type": "checkbox"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "class": "product-checkbox",
+        "data-product-id": "9901702611217",
+        "id": "product-9901702611217",
+        "type": "checkbox"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "form_type",
+        "type": "hidden",
+        "value": "customer"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "utf8",
+        "type": "hidden",
+        "value": "✓"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "name": "contact[tags]",
+        "type": "hidden",
+        "value": "newsletter"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "autocapitalize": "off",
+        "autocomplete": "email",
+        "autocorrect": "off",
+        "id": "NewsletterForm--sections--25532902080785__email_signup_34aPaY",
+        "name": "contact[email]",
+        "pattern": "^([a-zA-Z0-9_\\-\\.]+)@((\\[[0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3}\\.)|(([a-zA-Z0-9\\-]+\\.)+))([a-zA-Z]{2,4}|[0-9]{1,10})(\\]?)$",
+        "placeholder": "Email",
+        "required": "",
+        "title": "xxx@xxx.xxx",
+        "type": "email",
+        "value": ""
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "id": "NewsletterTerms-",
+        "required": "",
+        "type": "checkbox"
+      },
+      "tag": "INPUT"
+    },
+    {
+      "attributes": {
+        "autocomplete": "off",
+        "class": "search-field",
+        "id": "side-panel-search-input",
+        "name": "q",
+        "placeholder": "Search for anything",
+        "type": "search",
+        "value": ""
+      },
+      "tag": "INPUT"
+    }
+  ],
+  "text": "Skip to content\nSpecial Price Drop\n🔥 CLUB RIVIERA - Blazers Collection '26\n🔥 All Aboard - Boys Winter Collection '26\n🔥 Modern Heiress - Premium Silk Collection '26\n📺 Join Our Whatsapp Channel\nSpecial Price Drop\n🔥 CLUB RIVIERA - Blazers Collection '26\n🔥 All Aboard - Boys Winter Collection '26\n🔥 Modern Heiress - Premium Silk Collection '26\n📺 Join Our Whatsapp Channel\nSpecial Price Drop\n🔥 CLUB RIVIERA - Blazers Collection '26\n🔥 All Aboard - Boys Winter Collection '26\n🔥 Modern Heiress - Premium Silk Collection '26\n📺 Join Our Whatsapp Channel\nSpecial Price Drop\nNew Collections\nCeremonial\nWomen Pret\nWomen\nMen\nBoys\nGirls\nFragrances\nWinter Collection\nAccessories\nPK\n0\nHome\n/\nTuxedo 100ML - EBMF-TUXEDO100ML\nTuxedo 100ML\n\nMen's Perfume\n\nArticle No: EBMF-TUXEDO100ML\nPKR 3,500\n\nPay in 3 Installments of\n\n \n\nRs.\n\n1,341\n\nSIZE:\n100ml\nADD TO CART\nFragrance Notes\nDETAILS\nDESCRIPTION\nDELIVERIES & EXCHANGE\nTop Note: Oriental Fougere, Ginger, Nutmeg, Melon\nMiddle Note: Salty accord, Lavindin, Vanilla\nBase Note: Powdery, Vetiver, Ambergris\n\nSCENT PROFILE: OREINTAL, FRESH, AND SPICY\n\nFREQUENTLY BOUGHT TOGETHER\n \nPrime Gold 100ML\nPKR 4,000\nFREQUENTLY BOUGHT TOGETHER\n \nPrime 150ML\nPKR 800\n\nDISCLAIMER: ACTUAL PRODUCT COLOR AND TEXTURE MAY SLIGHTLY VARY FROM THE IMAGE.\n\n \n \nCopied to clipboard\nYOU MAY ALSO LIKE\n100ml\nPrime 100ML\n\nMen's Perfume\n\nPKR 4,000\n100ml\nPrime Gold 100ML\n\nMen's Perfume\n\nPKR 4,000\n100ml\nPrime Sport 100ML\n\nMen's Perfume\n\nPKR 4,000\n100ml\nPride 100ML\n\nMen's Perfume\n\nPKR 2,500\nNewsletter\n\nSign up for our newsletter and receive exclusive offers!\n\nEmail\nI agree to receiving marketing emails and special deals\n\nEmail us: cs@edenrobe.com\nCustomer Support: 021 37133266\n\nFollow Us\nFacebook\nInstagram\nWhatsapp\nLinkedin\nWhatsapp Channel\nTop Categories\nAllure Khaddar\nWomen Unstitched\nWomen Pret\nFragrances\nGift Cards\nInformation\nAbout Us\nBlogs\nStore Locator\nPrivacy Policy\nTerm & Condition\nFAQs\nCustomer Care\nReturn & Exchange Policy\nExchange Form\nShipping Policy\nContact Us\nCustomer Support: 021 37133266\nTrack Your Order\n\n© 2026 edenrobe PK, ALL RIGHTS RESERVED.\n\nPrivacy Policy\n|\nTerms & Conditions\n|\nFAQs\nCART\n\nYour cart is currently empty.\n\nSTART SHOPPING\nSELECT OPTIONS\nPOPULAR SEARCHES\nSPECIAL PRICE DROPNEW COLLECTIONSCEREMONIALWOMEN PRETWOMENMENBOYSGIRLSFRAGRANCESWINTER COLLECTIONACCESSORIESACCESSORIES\nTRENDING NOW\n100ml\nPrime Intense 100ML\n\nMen's Perfume\n\nPKR 3,000\n100ml\nRakeed 100ML\n\nUnisex Perfume\n\nPKR 3,000\n100ml\nPrime 100ML\n\nMen's Perfume\n\nPKR 4,000\n100ml\nTimeus 100ML\n\nMen's Perfume\n\nPKR 2,500\n150ml\nPrime 150ML\n\nMen's Deodorant\n\nPKR 800\n100ml\nInnocens 100ML\n\nWomen's Perfume\n\nPKR 4,000\n120ml\nAlpha 120ML\n\nMen's Perfume\n\nPKR 3,000",
+  "title": "Tuxedo 100ML - edenrobe PK",
+  "url": "https://edenrobe.com/products/tuxedo-100ml-ebmf-tuxedo100ml"
+}

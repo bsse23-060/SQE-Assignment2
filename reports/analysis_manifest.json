@@ -1,0 +1,17 @@
+{
+  "results_file": "C:\\Users\\saram\\Desktop\\Github projects\\SQE A2\\artifacts\\results.csv",
+  "results_sha256": "277d8c7e8c10280881d22a452e39b1994320211166241151f93382d2b495564e",
+  "attempts": 38,
+  "completed": 14,
+  "confidence": 0.95,
+  "target": 0.9,
+  "formula": "beta.ppf(0.05, passes, failures + 1); 0 if passes == 0",
+  "artifacts": {
+    "summary": "reports\\test_case_summary.csv",
+    "use_cases": "reports\\use_case_summary.csv",
+    "chart": "reports\\pass_fail_chart.png",
+    "blockers": "reports\\blocker_log.csv",
+    "defects": "reports\\defect_log.csv",
+    "interpretation": "reports\\statistical_interpretation.md"
+  }
+}

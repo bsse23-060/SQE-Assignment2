@@ -1,0 +1,11 @@
+trial_id,test_case,representative_id,email,product_fixture,quantity,second_product_fixture,second_quantity,account_fixture,address_fixture,viewport_width,viewport_height,context,fixture_status
+TC01-V-SUITE-VERIFY-001,TC01-V,TC01-V-SUITE-VERIFY-REP-001,qa-tc01-v-002@example.invalid,,2,,1,authorized-account-002,,1700,1020,single-suite-fix-verification-1700x1020,PENDING_APPROVAL
+TC01-I-SUITE-VERIFY-001,TC01-I,TC01-I-SUITE-VERIFY-REP-001,@missing-local-002.invalid,,2,,1,authorized-registration-context-002,,1700,1020,single-suite-fix-verification-1700x1020,PENDING_APPROVAL
+TC02-V-SUITE-VERIFY-001,TC02-V,TC02-V-SUITE-VERIFY-REP-001,,product-02,2,,1,authorized-account-002,approved-address-002,1700,1020,single-suite-fix-verification-1700x1020,PENDING_APPROVAL
+TC02-I-SUITE-VERIFY-001,TC02-I,TC02-I-SUITE-VERIFY-REP-001,,product-02,2,,1,,,1700,1020,single-suite-fix-verification-1700x1020,PENDING_APPROVAL
+TC03-V-SUITE-VERIFY-001,TC03-V,TC03-V-SUITE-VERIFY-REP-001,qa-tc03-v-002@example.invalid,product-02,2,,1,,approved-address-002,1700,1020,single-suite-fix-verification-1700x1020,PENDING_APPROVAL
+TC03-I-SUITE-VERIFY-001,TC03-I,TC03-I-SUITE-VERIFY-REP-001,@missing-local-002.invalid,product-02,2,,1,,approved-address-002,1700,1020,single-suite-fix-verification-1700x1020,PENDING_APPROVAL
+TC04-V-SUITE-VERIFY-001,TC04-V,TC04-V-SUITE-VERIFY-REP-001,,product-02,1,product-01,1,,,1700,1020,single-suite-fix-verification-1700x1020,READY_SMOKE
+TC04-I-SUITE-VERIFY-001,TC04-I,TC04-I-SUITE-VERIFY-REP-001,,,1,,1,,,1700,1020,single-suite-fix-verification-1700x1020,READY
+TC05-V-SUITE-VERIFY-001,TC05-V,TC05-V-SUITE-VERIFY-REP-001,,product-01,1,,1,,,1700,1020,single-suite-fix-verification-1700x1020,READY_SMOKE
+TC05-I-SUITE-VERIFY-001,TC05-I,TC05-I-SUITE-VERIFY-REP-001,,,1,,1,,,1700,1020,single-suite-fix-verification-1700x1020,READY
