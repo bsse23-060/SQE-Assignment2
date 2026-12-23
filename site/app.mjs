@@ -1,1 +1,22 @@
-import {summarize} from './model.mjs';const $=id=>document.getElementById(id);const pct=n=>n===null?'N/A':`${(100*n).toFixed(3)}%`;function render(){try{const r=summarize(...['pass','fail','blocked'].map(k=>$(k).valueAsNumber));$('decision').textContent=r.decision;$('completed').textContent=r.completed;$('rate').textContent=pct(r.rate);$('lower').textContent=pct(r.lower);$('excluded').textContent=r.blocked;$('error').textContent='';}catch(e){$('error').textContent=e.message;for(const id of ['decision','completed','rate','lower','excluded'])$(id).textContent='—';}}$('experiment').addEventListener('submit',e=>{e.preventDefault();render();});for(const b of document.querySelectorAll('[data-example]'))b.addEventListener('click',()=>{const v=b.dataset.example.split(',');['pass','fail','blocked'].forEach((k,i)=>$(k).value=v[i]);render();});render();
+import {summarize} from './model.mjs';
+const $=id=>document.getElementById(id),inputIds=['pass','fail','blocked'];
+const pct=n=>n===null?'N/A':`${(100*n).toFixed(3)}%`;
+function clearResults(decision,message=''){
+ $('decision').textContent=decision;
+ for(const id of ['completed','rate','lower','excluded'])$(id).textContent='-';
+ $('error').textContent=message;
+}
+function render(){
+ try{
+  const r=summarize(...inputIds.map(k=>$(k).valueAsNumber));
+  $('decision').textContent=r.decision;$('completed').textContent=r.completed;
+  $('rate').textContent=pct(r.rate);$('lower').textContent=pct(r.lower);
+  $('excluded').textContent=r.blocked;$('error').textContent='';
+ }catch(e){clearResults('Invalid input',e.message);}
+}
+$('experiment').addEventListener('submit',e=>{e.preventDefault();render();});
+for(const id of inputIds)$(id).addEventListener('input',()=>clearResults('Not calculated'));
+for(const b of document.querySelectorAll('[data-example]'))b.addEventListener('click',()=>{
+ const v=b.dataset.example.split(',');inputIds.forEach((k,i)=>$(k).value=v[i]);render();
+});
+render();

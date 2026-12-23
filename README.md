@@ -141,3 +141,6 @@ The ZIP is written to `dist/Edenrobe_SQE_Assignment_2.zip`. Private settings/fix
 The verified mapping to Daniel Galin Chapters 9–10 covers equivalence partitions (§9.5.1), testing process/case design (§10.1–10.2), automation (§10.3), evidence and termination. The report cites the university-hosted primary textbook text inspected for the 2004 edition; verify the edition against your course copy. The assignment supplies the exact statistical rule; it is not attributed to Galin. Official technical references: [Selenium waits](https://www.selenium.dev/documentation/webdriver/waits/), [Selenium Manager](https://www.selenium.dev/documentation/selenium_manager/), and [SciPy beta](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.beta.html). Site sources and their limitations are in the inspection record.
 
 Never click Place Order, Pay, final confirmation or COD controls. Never bypass verification, create bulk live accounts, submit real personal/payment data, or infer PASS from navigation or HTTP200.
+
+
+The static calculator clears its previous verdict immediately when counts are edited, rejects invalid counts with an explicit error, and provides boundary-value and browser regression tests. No live retail execution or changes to observed evidence are involved.
