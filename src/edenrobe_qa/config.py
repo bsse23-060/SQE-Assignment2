@@ -2,12 +2,13 @@
 from __future__ import annotations
 
 import json
+import math
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.parse import urlparse
 
-from dotenv import dotenv_values, load_dotenv
+from dotenv import dotenv_values
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -41,8 +42,6 @@ class Settings:
     @classmethod
     def load(cls, env_file: str | Path | None = None) -> "Settings":
         path = Path(env_file) if env_file else ROOT / "config/settings.env"
-        if path.exists():
-            load_dotenv(path, override=False)
         values = {**(dotenv_values(path) if path.exists() else {}), **os.environ}
         def get(key: str, default: object = "") -> object:
             return values.get(key, default)
@@ -68,8 +67,8 @@ class Settings:
         parsed = urlparse(result.base_url)
         if parsed.scheme not in {"http", "https"} or not parsed.netloc or parsed.username or parsed.password:
             raise ValueError("BASE_URL must be an http(s) URL without embedded credentials")
-        if result.timeout <= 0:
-            raise ValueError("EXPLICIT_WAIT_SECONDS must be positive")
+        if not math.isfinite(result.timeout) or result.timeout <= 0:
+            raise ValueError("EXPLICIT_WAIT_SECONDS must be finite and positive")
         if result.fixtures_path.exists():
             result.fixture_catalog = json.loads(result.fixtures_path.read_text(encoding="utf-8-sig"))
         return result

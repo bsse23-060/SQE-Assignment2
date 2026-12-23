@@ -1,5 +1,8 @@
 # Edenrobe — SQE Assignment 2
 
+**[Open the statistical QA browser demo](https://bsse23-060.github.io/SQE-Assignment2/)** · Explore hypothetical PASS/FAIL/BLOCKED counts with the same one-sided Clopper–Pearson acceptance rule. The static calculator does not run tests against any website and never fabricates observed evidence. Source in `site/`; verify with `node --test site/model.test.mjs`. The Python runner remains separately permission-gated. Config loading now keeps per-file permissions isolated and rejects non-finite wait values; prior coursework evidence remains unaltered.
+
+
 Python 3 / Selenium 4 / pytest / Page Object Model / pandas / SciPy / Matplotlib.
 
 **Latest completed-run update (8 November 2026):** 38 actual logged attempts: 14 PASS, 0 FAIL, 24 BLOCKED. Latest suite `20261108T121043Z-b52bba38` completed with 3 PASS / 0 FAIL / 7 BLOCKED. Six blocked flows lack confirmed prerequisites; TC04-V-R002 additionally timed out during drawer confirmation with the newsletter visible. Earlier passing cart observations remain preserved. All statistical decisions remain **INCONCLUSIVE**. Current CSV-derived tables and screenshots are authoritative.
