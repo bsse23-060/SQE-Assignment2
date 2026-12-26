@@ -144,3 +144,5 @@ Never click Place Order, Pay, final confirmation or COD controls. Never bypass v
 
 
 The static calculator clears its previous verdict immediately when counts are edited, rejects invalid counts with an explicit error, and provides boundary-value and browser regression tests. No live retail execution or changes to observed evidence are involved.
+
+The static calculator includes a planning-only estimate of the minimum number of additional consecutive hypothetical PASS observations needed to meet the fixed-sample lower-bound criterion (assuming no further failures or blockers and respecting the 1,000-count limit). It does not prescribe adaptive stopping or modify any original trial records. The browser regression checks stale values, invalid counts, and planning limits.
