@@ -15,3 +15,26 @@ test('planning estimates honor fixed-sample thresholds and blocked count capacit
  }
  assert.throws(()=>additionalPasses(1,-1));assert.throws(()=>additionalPasses(1000,0,1));
 });
+
+import {blockerSensitivity} from './model.mjs';
+test('what-if endpoints match every binary completion pattern for small counts',()=>{
+  for(let p=0;p<=4;p++) for(let f=0;f<=4;f++) for(let b=0;b<=7;b++){
+    const s=blockerSensitivity(p,f,b);
+    const known=Array(p).fill(1).concat(Array(f).fill(0));
+    if(!known.length && !b){ assert.deepEqual(s,{attempted:0,coverage:null,min:null,max:null}); continue; }
+    const outcomes=[];
+    for(let mask=0;mask<2**b;mask++){
+      const complete=known.concat(Array.from({length:b},(_,i)=>(mask>>i)&1));
+      outcomes.push(complete.reduce((a,x)=>a+x,0)/complete.length);
+    }
+    assert.equal(s.min,Math.min(...outcomes)); assert.equal(s.max,Math.max(...outcomes));
+    assert.equal(s.coverage,known.length/s.attempted); assert.equal(s.attempted,p+f+b);
+  }
+});
+test('all-blocked, cap and invalid counts stay distinct from the completed-case decision',()=>{
+  assert.deepEqual(blockerSensitivity(0,0,1000),{attempted:1000,coverage:0,min:0,max:1});
+  assert.deepEqual(blockerSensitivity(500,500,0),{attempted:1000,coverage:1,min:.5,max:.5});
+  assert.deepEqual(blockerSensitivity(29,0,71),{attempted:100,coverage:.29,min:.29,max:1});
+  assert.equal(summarize(29,0,71).decision,'ACCEPTED');
+  for(const args of [[0,0,1001],[0,-1,2],[1.5,0,0],[1,0,NaN]])assert.throws(()=>blockerSensitivity(...args),RangeError);
+});

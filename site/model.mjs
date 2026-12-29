@@ -17,3 +17,18 @@ export function additionalPasses(passes,failures,blocked=0){
  }
  return lo;
 }
+
+/** Descriptive sensitivity analysis, not an interval for a population parameter.
+ * Each unresolved blocker is assigned either PASS or FAIL only in this what-if.
+ * The original confidence rule remains conditional on completed observations.
+ */
+export function blockerSensitivity(passes, failures, blocked = 0) {
+  counts(passes, failures, blocked);
+  const completed = passes + failures;
+  const attempted = completed + blocked;
+  if (attempted === 0) return { attempted, coverage: null, min: null, max: null };
+  return {
+    attempted, coverage: completed / attempted,
+    min: passes / attempted, max: (passes + blocked) / attempted,
+  };
+}

@@ -145,4 +145,6 @@ Never click Place Order, Pay, final confirmation or COD controls. Never bypass v
 
 The static calculator clears its previous verdict immediately when counts are edited, rejects invalid counts with an explicit error, and provides boundary-value and browser regression tests. No live retail execution or changes to observed evidence are involved.
 
+The demo also shows how much of a hypothetical sample actually completed and what the pass rate across *all* attempts could have been if blockers had resolved. Try **29 passes + 71 blocked**: the fixed-sample rule accepts 29/29 completed, yet only 29% of attempts completed. The all-attempt pass rate could range from 29% to 100%. These extremes are sensitivity scenarios, not a confidence interval or certification of untested behavior; the original evidence is unchanged.
+
 The static calculator includes a planning-only estimate of the minimum number of additional consecutive hypothetical PASS observations needed to meet the fixed-sample lower-bound criterion (assuming no further failures or blockers and respecting the 1,000-count limit). It does not prescribe adaptive stopping or modify any original trial records. The browser regression checks stale values, invalid counts, and planning limits.
